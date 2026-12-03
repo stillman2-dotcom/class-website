@@ -1,28 +1,33 @@
 h1 {
-    color: #704477;
+    color: #c2185b;
     margin: 10px;
     padding: 10px;
-    border: 2px solid #704477;
+    border: none;
 }
 
 h2 {
-    color: #704477; 
+    color: #c2185b; 
 }
- body {
-    background-color: #F8D7E3;
+body {
+    background-color: #30204F;
+    background-image: url("disco-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
     font-family: 'Times New Roman', serif;
-    color: #35213B;
- }
+    color: #c2185b;
+}
 .intro {
   margin: 10px;
   padding: 10px;
-  border: 1px #704477;
+
 }
 
 #hero {
   margin: 10px;
   padding: 10px;
-  border: 2px #704477;
+  border: none;
 }
 
 * {
@@ -54,7 +59,7 @@ main > section,
 main > article {
     min-width: 0;
     padding: 20px;
-    border: 2px solid #704477;
+    border: 2px solid #c2185b;
     border-radius: 8px;
     overflow-wrap: break-word;
 }
@@ -71,7 +76,7 @@ main > article {
     }
 }
     a {
-    color: #704477;
+    color: #c2185b;
     text-decoration: none;
     font-weight: bold;
 }
@@ -83,9 +88,9 @@ a:hover {
 button {
     background-color: #C2185B;
     color: #FFFFFF;
-    border: 2px solid #704477;
+    border: 2px solid #c2185b;
     padding: 10px 15px;
-    border-radius: 8px;
+    border-radius: 6px;
     cursor: pointer;
 }
 #dance-gif {
@@ -93,29 +98,23 @@ button {
     width: 100%;
     height: auto;
     margin: 15px auto;
-    border-radius: 8px;
+    border-radius: 4px;
 }
 #mood-picker {
-    background-image:
-        radial-gradient(circle at 10% 20%, white 0 2px, transparent 3px),
-        radial-gradient(circle at 85% 15%, white 0 2px, transparent 3px),
-        radial-gradient(circle at 70% 75%, white 0 2px, transparent 3px),
-        radial-gradient(circle at 25% 85%, white 0 2px, transparent 3px),
-        linear-gradient(135deg, #ffffff, #bfc0c0, #f8d7e3, #d8b4c8, #ffffff, #a9a9a9);
-
+    background: #F8BFD8;
     background-repeat: no-repeat;
     padding: 20px;
     margin: 20px 0;
-    border: 2px solid #704477;
+    border: 2px solid #C2185B;
     border-radius: 12px;
-    color: #35213B;
+    color: #c2185b;
 }
 #mood-box {
     background-color: #F8D7E3;
-    color: #35213B;
+    color: #c2185b;
     padding: 15px;
     margin-top: 15px;
-    border: 2px solid #704477;
+    border: 2px solid #C2185B;
     border-radius: 8px;
     min-height: 30px;
 }
