@@ -45,3 +45,59 @@ document.querySelector("#add-favorite").addEventListener("click", function() {
         favoriteInput.value = "";
     }
 });
+// Find the contact form and its fields
+const contactForm = document.querySelector("#contact-form");
+const nameInput = document.querySelector("#name");
+const emailInput = document.querySelector("#email");
+const subjectInput = document.querySelector("#subject");
+const messageInput = document.querySelector("#message");
+
+// Check the form when submitted
+contactForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    let valid = true;
+
+    // Check for empty fields
+    if (nameInput.value.trim() === "") {
+        document.querySelector("#name-error").textContent = "Please enter your name.";
+        valid = false;
+    }
+
+    if (emailInput.value.trim() === "") {
+        document.querySelector("#email-error").textContent = "Please enter your email.";
+        valid = false;
+    } else if (!emailInput.value.includes("@") || !emailInput.value.includes(".")) {
+        document.querySelector("#email-error").textContent = "Please enter a valid email.";
+        valid = false;
+    }
+
+    if (subjectInput.value.trim() === "") {
+        document.querySelector("#subject-error").textContent = "Please enter a subject.";
+        valid = false;
+    }
+
+    if (messageInput.value.trim() === "") {
+        document.querySelector("#message-error").textContent = "Please enter a message.";
+        valid = false;
+    }
+});
+
+// Clear each error when the user starts correcting a field
+contactForm.addEventListener("input", function(event) {
+    if (event.target.id === "name") {
+        document.querySelector("#name-error").textContent = "";
+    }
+
+    if (event.target.id === "email") {
+        document.querySelector("#email-error").textContent = "";
+    }
+
+    if (event.target.id === "subject") {
+        document.querySelector("#subject-error").textContent = "";
+    }
+
+    if (event.target.id === "message") {
+        document.querySelector("#message-error").textContent = "";
+    }
+});
