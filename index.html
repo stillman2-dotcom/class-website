@@ -80,7 +80,29 @@
     </p>
 </div>
 </article>
+<section>
+    <h2>Contact Me</h2>
 
+    <form id="contact-form" novalidate>
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+        <p id="name-error"></p>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        <p id="email-error"></p>
+
+        <label for="subject">Subject:</label>
+        <input type="text" id="subject" required>
+        <p id="subject-error"></p>
+
+        <label for="message">Message:</label>
+        <textarea id="message" required></textarea>
+        <p id="message-error"></p>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
     </main>
     <footer>
     <p>Thank you for visiting my first webpage!</p>
